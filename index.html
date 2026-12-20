@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pepe's Christmas ($PEPEMAS) — Ethereum</title>
+  <meta name="description" content="Pepe's Christmas ($PEPEMAS) on Ethereum. Green candles under the tree for the 2026 holiday meme rally." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="snow-canvas" class="snow-canvas" aria-hidden="true"></canvas>
+  <div class="halftone-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <img class="brand-avatar" src="assets/mascot.png" alt="Pepe's Christmas mascot" />
+        <span class="brand-text">
+          <span class="brand-name">Pepe's Christmas</span>
+          <span class="brand-sub">$PEPEMAS &bull; ETH</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#lore">Narrative</a>
+        <a href="#token">Token Info</a>
+        <a href="#buy">How to Buy</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a id="nav-x" class="icon-btn" href="#" target="_blank" rel="noopener noreferrer" aria-label="X" hidden>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a id="nav-tg" class="icon-btn" href="#" target="_blank" rel="noopener noreferrer" aria-label="Telegram" hidden>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.944 4.667a1.5 1.5 0 0 0-1.644-.23L2.88 11.79a1.2 1.2 0 0 0 .088 2.244l4.42 1.38 1.72 5.45a1.1 1.1 0 0 0 1.84.43l2.63-2.66 4.74 3.49a1.4 1.4 0 0 0 2.2-.84l2.76-15.17a1.5 1.5 0 0 0-.334-1.447zM9.72 15.19l-.34 3.31-1.15-3.64 9.9-6.61-8.41 6.94z"/></svg>
+        </a>
+        <a class="btn btn-primary" href="#token">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.75 5.75 12.25 12 16l6.25-3.75L12 1.75Zm0 16L5.75 14 12 22.25 18.25 14 12 17.75Z"/></svg>
+          <span>$PEPEMAS</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-row">
+            <span class="pill pill-eth">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.75 5.75 12.25 12 16l6.25-3.75L12 1.75Zm0 16L5.75 14 12 22.25 18.25 14 12 17.75Z"/></svg>
+              Ethereum Mainnet
+            </span>
+            <span class="pill pill-holiday">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M4.93 19.07 19.07 4.93"/></svg>
+              Santa Rally 2026
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="accent-green">PEPE'S</span><br />
+            <span class="accent-red">CHRISTMAS</span>
+          </h1>
+
+          <p class="hero-lead">
+            <strong>Green candles under the tree.</strong> The internet's most iconic frog just threw on the Santa hat, string-light scarf, and ugly sweater to lead the holiday meme rally on Ethereum.
+          </p>
+
+          <div class="ca-box">
+            <div class="ca-meta">
+              <span class="ca-label">Ethereum Contract Address</span>
+              <span id="ca-display" class="ca-value">CA: TBA (Ethereum Launch Soon)</span>
+            </div>
+            <button id="copy-ca-btn" class="copy-btn" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span id="copy-ca-label">TBA</span>
+            </button>
+          </div>
+
+          <div class="hero-cta">
+            <a id="hero-uniswap" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" hidden>Buy on Uniswap</a>
+            <a id="hero-dex" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" hidden>DexScreener</a>
+            <a id="hero-etherscan" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" hidden>Etherscan</a>
+            <a id="hero-x" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" hidden>Follow on X</a>
+            <a id="hero-tg" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" hidden>Join Telegram</a>
+            <a class="btn btn-crimson" href="#lore">Read the Lore</a>
+            <a class="btn btn-secondary" href="#buy">How to Buy</a>
+          </div>
+
+          <div class="countdown-bar" aria-label="Countdown to Christmas 2026">
+            <span class="countdown-title">Christmas Rally<br />Countdown</span>
+            <div class="cd-unit"><span id="cd-days" class="cd-num">04</span><span class="cd-lbl">Days</span></div>
+            <div class="cd-unit"><span id="cd-hours" class="cd-num">00</span><span class="cd-lbl">Hours</span></div>
+            <div class="cd-unit"><span id="cd-mins" class="cd-num">00</span><span class="cd-lbl">Mins</span></div>
+            <div class="cd-unit"><span id="cd-secs" class="cd-num">00</span><span class="cd-lbl">Secs</span></div>
+          </div>
+        </div>
+
+        <div class="hero-art-wrap">
+          <div class="sticker sticker-top">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+            $PEPEMAS
+          </div>
+          <div class="hero-art-card">
+            <div class="hero-art-inner">
+              <img src="assets/mascot.png" alt="Pepe's Christmas wearing a red Santa hat, holiday sweater, string-light scarf, and candy cane" />
+            </div>
+          </div>
+          <div class="sticker sticker-bottom">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.75 5.75 12.25 12 16l6.25-3.75L12 1.75Zm0 16L5.75 14 12 22.25 18.25 14 12 17.75Z"/></svg>
+            ETH Edition
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item"><span class="marquee-dot"></span>$PEPEMAS</span>
+        <span class="marquee-item"><span class="marquee-dot red"></span>PEPE'S CHRISTMAS</span>
+        <span class="marquee-item"><span class="marquee-dot gold"></span>ETHEREUM MAINNET</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>GREEN CANDLES UNDER THE TREE</span>
+        <span class="marquee-item"><span class="marquee-dot red"></span>SANTA RALLY 2026</span>
+        <span class="marquee-item"><span class="marquee-dot gold"></span>PURE HOLIDAY MEME</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>$PEPEMAS</span>
+        <span class="marquee-item"><span class="marquee-dot red"></span>PEPE'S CHRISTMAS</span>
+        <span class="marquee-item"><span class="marquee-dot gold"></span>ETHEREUM MAINNET</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>GREEN CANDLES UNDER THE TREE</span>
+        <span class="marquee-item"><span class="marquee-dot red"></span>SANTA RALLY 2026</span>
+        <span class="marquee-item"><span class="marquee-dot gold"></span>PURE HOLIDAY MEME</span>
+      </div>
+    </div>
+
+    <section id="lore" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">The Holiday Narrative</span>
+            <h2 class="section-title">Santa Took the Night Off.<br />Pepe Took the Sleigh.</h2>
+          </div>
+          <p class="section-desc">
+            Every December, crypto waits for the Santa Claus Rally. $PEPEMAS brings classic frog culture to Ethereum for the most festive season on-chain.
+          </p>
+        </div>
+
+        <div class="lore-grid">
+          <article class="card">
+            <div class="card-icon green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+            </div>
+            <h3>The Santa Rally Meme</h3>
+            <p>December charts belong to seasonal memes. Pepe's Christmas pairs the most recognizable frog on the internet with peak holiday momentum.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon red">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+            </div>
+            <h3>Zero Fake Promises</h3>
+            <p>No bloated roadmaps, no invented AI buzzwords, no fake stats. Just bold artwork, festive frog energy, and a community celebrating December on-chain.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon eth">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.75 5.75 12.25 12 16l6.25-3.75L12 1.75Zm0 16L5.75 14 12 22.25 18.25 14 12 17.75Z"/></svg>
+            </div>
+            <h3>Home on Ethereum</h3>
+            <p>Pepe's original on-chain home is Ethereum. $PEPEMAS brings the Christmas edition straight to ERC-20 wallets and mainnet liquidity.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="showcase-card">
+          <img src="assets/sleigh-banner.jpg" alt="Pepe riding a Christmas sleigh tossing golden coins under winter fireworks" />
+          <div class="showcase-overlay">
+            <div class="showcase-copy">
+              <span class="eyebrow" style="color: var(--gold);">Holiday Sleigh Express</span>
+              <h3>Delivering Green Candles Across Ethereum</h3>
+              <p>Ugly sweater zipped. String lights glowing. Candy cane locked in. Pepe's Christmas is built for the December timeline.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="token" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Verified Details</span>
+            <h2 class="section-title">Token Info</h2>
+          </div>
+          <p class="section-desc">
+            Always verify the official Ethereum contract address from this site once announced before swapping.
+          </p>
+        </div>
+
+        <div class="spec-grid">
+          <div class="spec-card">
+            <span class="spec-key">Token Name</span>
+            <span class="spec-val">Pepe's Christmas</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-key">Ticker</span>
+            <span class="spec-val mono">$PEPEMAS</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-key">Network</span>
+            <span class="spec-val">Ethereum (ERC-20)</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-key">Contract Address</span>
+            <span id="spec-ca" class="spec-val mono">TBA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="buy" class="section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Quick Start</span>
+            <h2 class="section-title">How to Buy on Ethereum</h2>
+          </div>
+          <p class="section-desc">
+            Four simple steps to be ready when the official Ethereum contract address goes live.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Set Up a Wallet</h3>
+            <p>Install Rabby, MetaMask, or any standard Ethereum wallet and back up your recovery phrase offline.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Fund With ETH</h3>
+            <p>Transfer ETH to your wallet on Ethereum mainnet to cover both your swap amount and network gas.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Verify the Official CA</h3>
+            <p>Wait for the official Ethereum contract address to be posted here and never trust random lookalike tickers.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">04</span>
+            <h3>Swap on Uniswap</h3>
+            <p>Paste the verified $PEPEMAS contract into Uniswap on Ethereum mainnet, confirm your swap, and enjoy the holidays.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="#top">
+          <img class="brand-avatar" src="assets/mascot.png" alt="Pepe's Christmas" />
+          <span class="brand-text">
+            <span class="brand-name">Pepe's Christmas</span>
+            <span class="brand-sub">$PEPEMAS &bull; Ethereum</span>
+          </span>
+        </a>
+
+        <div class="footer-links">
+          <a id="footer-x" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" hidden>X / Twitter</a>
+          <a id="footer-tg" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" hidden>Telegram</a>
+        </div>
+      </div>
+
+      <p class="disclaimer">
+        $PEPEMAS (Pepe's Christmas) is a community meme coin on Ethereum created for entertainment and holiday culture, with no intrinsic value or expectation of financial return. Cryptocurrency trading involves risk; always verify the official Ethereum contract address before interacting with any pool.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
