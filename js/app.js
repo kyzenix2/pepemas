@@ -21,6 +21,8 @@
         setTimeout(() => { copyLabel.textContent = "TBA"; }, 1600);
       });
     } else {
+      copyLabel.textContent = "COPY CA";
+      copyBtn.removeAttribute("aria-disabled");
       copyBtn.addEventListener("click", async () => {
         try {
           await navigator.clipboard.writeText(ca);
